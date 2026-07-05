@@ -2,6 +2,7 @@
 
 import { useGameStore } from '../store/gameStore';
 import { playSFX } from '../hooks/useAudioEngine';
+import { useTranslation } from '../i18n/useTranslation';
 
 export default function AudioControls() {
   const musicEnabled  = useGameStore(s => s.musicEnabled);
@@ -12,6 +13,7 @@ export default function AudioControls() {
   const setSFX        = useGameStore(s => s.setSFXEnabled);
   const setMusicVol   = useGameStore(s => s.setMusicVolume);
   const setSFXVol     = useGameStore(s => s.setSFXVolume);
+  const { t } = useTranslation();
 
   const handleMusicToggle = () => {
     playSFX('click');
@@ -35,7 +37,7 @@ export default function AudioControls() {
     <div className="relative z-10 flex flex-col gap-3 pt-4 border-t border-white/5">
       {/* Header */}
       <h3 className="text-[11px] uppercase tracking-[0.2em] font-bold text-white/40 mb-1 text-center">
-        Audio
+        {t('audio.header')}
       </h3>
 
       {/* Toggle Buttons Row */}
@@ -44,7 +46,7 @@ export default function AudioControls() {
         <button
           onClick={handleMusicToggle}
           onMouseEnter={() => playSFX('hover')}
-          title={musicEnabled ? 'Music ON — click to mute' : 'Music OFF — click to enable'}
+          title={musicEnabled ? t('audio.musicOn') : t('audio.musicOff')}
           className={`
             flex-1 flex flex-col items-center gap-1 py-2 px-1 rounded-xl border text-[10px] font-bold uppercase tracking-widest
             transition-all duration-300 cursor-pointer
@@ -55,14 +57,14 @@ export default function AudioControls() {
           `}
         >
           <span className="text-base">{musicEnabled ? '🎵' : '🔇'}</span>
-          <span>Music</span>
+          <span>{t('audio.music')}</span>
         </button>
 
         {/* SFX toggle */}
         <button
           onClick={handleSFXToggle}
           onMouseEnter={() => playSFX('hover')}
-          title={sfxEnabled ? 'SFX ON — click to mute' : 'SFX OFF — click to enable'}
+          title={sfxEnabled ? t('audio.sfxOn') : t('audio.sfxOff')}
           className={`
             flex-1 flex flex-col items-center gap-1 py-2 px-1 rounded-xl border text-[10px] font-bold uppercase tracking-widest
             transition-all duration-300 cursor-pointer
@@ -73,7 +75,7 @@ export default function AudioControls() {
           `}
         >
           <span className="text-base">{sfxEnabled ? '🔊' : '🔈'}</span>
-          <span>SFX</span>
+          <span>{t('audio.sfx')}</span>
         </button>
       </div>
 
@@ -82,7 +84,7 @@ export default function AudioControls() {
         {/* Music Volume */}
         <div className="flex flex-col gap-1">
           <div className="flex justify-between items-center">
-            <span className="text-[10px] uppercase tracking-widest text-purple-400/80 font-bold">Music Vol</span>
+            <span className="text-[10px] uppercase tracking-widest text-purple-400/80 font-bold">{t('audio.musicVol')}</span>
             <span className="text-[10px] font-mono text-purple-400/80">{Math.round(musicVolume * 100)}%</span>
           </div>
           <div className="relative group">
@@ -118,7 +120,7 @@ export default function AudioControls() {
         {/* SFX Volume */}
         <div className="flex flex-col gap-1">
           <div className="flex justify-between items-center">
-            <span className="text-[10px] uppercase tracking-widest text-cyan-400/80 font-bold">SFX Vol</span>
+            <span className="text-[10px] uppercase tracking-widest text-cyan-400/80 font-bold">{t('audio.sfxVol')}</span>
             <span className="text-[10px] font-mono text-cyan-400/80">{Math.round(sfxVolume * 100)}%</span>
           </div>
           <div className="relative group">

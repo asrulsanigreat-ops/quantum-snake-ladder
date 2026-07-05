@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { BOARD_EVENTS, LADDERS, SNAKES } from '../data/board';
 import { useGameStore } from '../store/gameStore';
 import Astronaut from './Astronaut';
+import { useTranslation } from '../i18n/useTranslation';
 
 function buildBoardLayout(): number[][] {
   const grid: number[][] = [];
@@ -89,6 +90,7 @@ export default function Board() {
   const floatingText = useGameStore(s => s.floatingText);
   const trapPhase = useGameStore(s => s.trapPhase);
   const animatingPlayerId = useGameStore(s => s.animatingPlayerId);
+  const { t } = useTranslation();
 
   const svgPaths = useMemo(() => {
     return (
@@ -218,7 +220,7 @@ export default function Board() {
                         </div>
                         <div className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-cyan-100 shadow-[0_0_8px_2px_rgba(34,211,238,1)]" />
                       </div>
-                      <span className="mt-0.5 text-[5px] sm:text-[6px] font-bold text-cyan-300 leading-none tracking-tight hidden sm:block uppercase drop-shadow-[0_0_4px_rgba(34,211,238,0.8)]">Entry</span>
+                      <span className="mt-0.5 text-[5px] sm:text-[6px] font-bold text-cyan-300 leading-none tracking-tight hidden sm:block uppercase drop-shadow-[0_0_4px_rgba(34,211,238,0.8)]">{t('board.entry')}</span>
                     </div>
                   )}
 
@@ -229,7 +231,7 @@ export default function Board() {
                         <div className="absolute inset-0 rounded-full border-t-2 border-cyan-400 rotate-45 shadow-[0_-3px_5px_rgba(34,211,238,0.8)] opacity-80" />
                         <div className="text-cyan-200 drop-shadow-[0_0_5px_rgba(34,211,238,1)] text-[10px] sm:text-[12px] transform -translate-y-0.5">⬆</div>
                       </div>
-                      <span className="mt-0.5 text-[5px] sm:text-[6px] font-bold text-cyan-300 leading-none tracking-tight hidden sm:block uppercase drop-shadow-[0_0_4px_rgba(34,211,238,0.8)]">Exit</span>
+                      <span className="mt-0.5 text-[5px] sm:text-[6px] font-bold text-cyan-300 leading-none tracking-tight hidden sm:block uppercase drop-shadow-[0_0_4px_rgba(34,211,238,0.8)]">{t('board.exit')}</span>
                     </div>
                   )}
 
@@ -248,7 +250,7 @@ export default function Board() {
                         </div>
                         <div className="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-black shadow-[0_0_6px_2px_rgba(192,34,238,0.6)_inset] z-10 border-[0.5px] border-purple-800 animate-pulse" style={{ animationDuration: '0.5s' }} />
                       </div>
-                      <span className="mt-0.5 text-[5px] sm:text-[6px] font-bold text-pink-400 leading-none tracking-tight hidden sm:block uppercase drop-shadow-[0_0_4px_rgba(236,72,153,0.8)]">Trap</span>
+                      <span className="mt-0.5 text-[5px] sm:text-[6px] font-bold text-pink-400 leading-none tracking-tight hidden sm:block uppercase drop-shadow-[0_0_4px_rgba(236,72,153,0.8)]">{t('board.trap')}</span>
                     </div>
                   )}
 
@@ -259,7 +261,7 @@ export default function Board() {
                         <div className="absolute inset-0 rounded-full border-b-2 border-red-500 -rotate-45 shadow-[0_3px_5px_rgba(239,68,68,0.8)] opacity-80" />
                         <div className="text-pink-300 drop-shadow-[0_0_5px_rgba(236,72,153,1)] text-[10px] sm:text-[12px] transform translate-y-0.5">⬇</div>
                       </div>
-                      <span className="mt-0.5 text-[5px] sm:text-[6px] font-bold text-pink-300 leading-none tracking-tight hidden sm:block uppercase drop-shadow-[0_0_4px_rgba(236,72,153,0.8)]">Fall</span>
+                      <span className="mt-0.5 text-[5px] sm:text-[6px] font-bold text-pink-300 leading-none tracking-tight hidden sm:block uppercase drop-shadow-[0_0_4px_rgba(236,72,153,0.8)]">{t('board.fall')}</span>
                     </div>
                   )}
 
@@ -267,7 +269,7 @@ export default function Board() {
                   {sq === 100 && (
                     <div className="absolute inset-0 bg-gradient-to-br from-indigo-950 to-blue-900/20 flex flex-col items-center justify-center">
                       <span className="text-[20px] sm:text-[32px] font-black glow-text text-white mb-1">100</span>
-                      <span className="text-[8px] uppercase tracking-[0.2em] text-cyan-400 font-bold">Finish</span>
+                      <span className="text-[8px] uppercase tracking-[0.2em] text-cyan-400 font-bold">{t('board.finish')}</span>
                     </div>
                   )}
 
@@ -341,7 +343,7 @@ export default function Board() {
             transition={{ duration: 1.2, ease: 'easeOut' }}
             className={`absolute inset-0 m-auto w-max h-max z-50 text-[16px] sm:text-2xl font-black italic tracking-widest bg-black/60 px-6 py-3 rounded-full border ${floatingText.type === 'wormhole' ? 'text-cyan-400 border-cyan-400/50' : floatingText.type === 'trap' ? 'text-pink-400 border-pink-400/50' : 'text-yellow-400 border-yellow-400/50'} shadow-2xl backdrop-blur-md pointer-events-none drop-shadow-[0_0_10px_rgba(255,255,255,0.3)]`}
           >
-            {floatingText.text}
+            {t(floatingText.text)}
           </motion.div>
         )}
       </AnimatePresence>
@@ -350,11 +352,11 @@ export default function Board() {
       <div className="flex justify-center gap-6 mt-4 text-[10px] sm:text-xs">
         <div className="flex items-center gap-2 text-cyan-400 font-bold uppercase tracking-widest">
           <div className="w-3 h-3 rounded-full border border-cyan-400 glow-border-cyan" />
-          Wormhole
+          {t('board.wormhole')}
         </div>
         <div className="flex items-center gap-2 text-pink-400 font-bold uppercase tracking-widest">
           <div className="w-3 h-3 rounded-full border border-pink-400 glow-border-purple" />
-          Energy Trap
+          {t('board.energyTrap')}
         </div>
       </div>
     </div>

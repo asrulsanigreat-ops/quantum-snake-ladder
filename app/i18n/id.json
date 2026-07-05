@@ -1,0 +1,277 @@
+{
+  "nav": {
+    "subtitle": "Jelajahi kosmos melalui fisika",
+    "toggleTheme": "Ganti tema",
+    "reset": "Reset",
+    "resetConfirm": "Reset permainan? Semua progres akan hilang.",
+    "langSwitcher": "Bahasa"
+  },
+  "home": {
+    "launchPrompt": "Mulai permainan untuk memulai perjalanan kosmismu",
+    "destination": "Tujuan",
+    "players": "Pemain",
+    "engine": "Mesin",
+    "abortMission": "Batalkan Misi",
+    "abortConfirm": "Kembali ke lobi? Permainan saat ini akan hilang."
+  },
+  "start": {
+    "subtitle": "Ular & Tangga",
+    "options": {
+      "2": { "label": "2 Pemain", "desc": "Duel Klasik" },
+      "3": { "label": "3 Pemain", "desc": "Tiga Serangkai" },
+      "4": { "label": "4 Pemain", "desc": "Regu Kosmos" }
+    },
+    "initialize": "Mulai Misi"
+  },
+  "dice": {
+    "currentTurn": "Giliran Saat Ini",
+    "rolling": "Mengocok...",
+    "ignition": "Lempar"
+  },
+  "audio": {
+    "header": "Audio",
+    "music": "Musik",
+    "sfx": "SFX",
+    "musicVol": "Vol Musik",
+    "sfxVol": "Vol SFX",
+    "musicOn": "Musik AKTIF — klik untuk sunyi",
+    "musicOff": "Musik MATI — klik untuk aktifkan",
+    "sfxOn": "SFX AKTIF — klik untuk sunyi",
+    "sfxOff": "SFX MATI — klik untuk aktifkan"
+  },
+  "question": {
+    "wormholeVerification": "Verifikasi Lubang Cacing",
+    "energyFieldAnalysis": "Analisis Medan Energi",
+    "player": "Pemain:",
+    "accessGranted": "Akses Diberikan",
+    "shieldsFailed": "Perisai Gagal",
+    "accelerating": "Mempercepat melalui Lubang Cacing",
+    "distortionSync": "Distorsi Tersinkronisasi",
+    "wormholeCollapsed": "Lubang Cacing Runtuh",
+    "fallingSpacetime": "Jatuh melalui Ruang-Waktu",
+    "explanation": "Penjelasan:",
+    "continue": "Lanjutkan"
+  },
+  "win": {
+    "missionAccomplished": "Misi Selesai",
+    "conqueredCosmos": "TELAH MENAKLUKKAN KOSMOS",
+    "finalRank": "Peringkat Akhir:",
+    "precision": "Presisi",
+    "reinitialize": "Inisialisasi Ulang Kosmos"
+  },
+  "board": {
+    "wormhole": "Lubang Cacing",
+    "energyTrap": "Jebakan Energi",
+    "entry": "Masuk",
+    "exit": "Keluar",
+    "trap": "Jebakan",
+    "fall": "Jatuh",
+    "finish": "Selesai"
+  },
+  "floating": {
+    "wormhole": "Lubang Cacing Aktif!",
+    "trap": "Jebakan Energi!"
+  },
+  "questions": {
+    "1": {
+      "text": "Apakah hukum kedua Newton tentang gerak?",
+      "choices": {
+        "A": "F = ma",
+        "B": "E = mc²",
+        "C": "v = u + at",
+        "D": "p = mv"
+      },
+      "explanation": "Hukum ke-2 Newton menyatakan bahwa Gaya sama dengan massa dikali percepatan (F = ma). Ini adalah dasar mekanika klasik."
+    },
+    "2": {
+      "text": "Apakah yang dinyatakan oleh Prinsip Ketidakpastian Heisenberg?",
+      "choices": {
+        "A": "Energi selalu kekal",
+        "B": "Anda tidak dapat mengetahui posisi dan momentum suatu partikel secara tepat pada saat yang bersamaan",
+        "C": "Cahaya selalu merambat pada kecepatan yang sama",
+        "D": "Materi dan energi adalah setara"
+      },
+      "explanation": "Prinsip Heisenberg: Δx · Δp ≥ ℏ/2. Semakin tepat Anda mengetahui posisi, semakin tidak tepat Anda mengetahui momentum, dan sebaliknya."
+    },
+    "3": {
+      "text": "Ilmuwan manakah yang merumuskan hukum gravitasi universal?",
+      "choices": {
+        "A": "Albert Einstein",
+        "B": "Galileo Galilei",
+        "C": "Isaac Newton",
+        "D": "Niels Bohr"
+      },
+      "explanation": "Isaac Newton merumuskan F = Gm₁m₂/r² pada tahun 1687, yang menjelaskan daya tarik gravitasi antara dua massa apa pun di alam semesta."
+    },
+    "4": {
+      "text": "Apakah dualitas gelombang-partikel itu?",
+      "choices": {
+        "A": "Hanya cahaya yang berperilaku seperti gelombang",
+        "B": "Objek kuantum menunjukkan sifat seperti gelombang sekaligus seperti partikel",
+        "C": "Partikel dapat merambat lebih cepat daripada cahaya",
+        "D": "Gelombang membawa massa"
+      },
+      "explanation": "Dualitas gelombang-partikel, yang ditunjukkan oleh eksperimen celah ganda, membuktikan bahwa objek kuantum seperti elektron dan foton menunjukkan karakteristik gelombang dan partikel secara bersamaan."
+    },
+    "5": {
+      "text": "Apakah satuan dari muatan listrik?",
+      "choices": {
+        "A": "Volt",
+        "B": "Ampere",
+        "C": "Coulomb",
+        "D": "Watt"
+      },
+      "explanation": "Coulomb (C) adalah satuan SI untuk muatan listrik. Satu Coulomb adalah muatan yang dipindahkan oleh arus sebesar 1 Ampere dalam waktu 1 detik."
+    },
+    "6": {
+      "text": "Apakah arti dari E = mc²?",
+      "choices": {
+        "A": "Energi sama dengan massa dikali kecepatan cahaya",
+        "B": "Energi sama dengan massa dikali kuadrat kecepatan cahaya",
+        "C": "Massa sama dengan energi dikali kecepatan cahaya",
+        "D": "Energi adalah konstan di semua kerangka acuan"
+      },
+      "explanation": "Persamaan terkenal Einstein E = mc² menyatakan bahwa energi (E) sama dengan massa (m) dikali kuadrat kecepatan cahaya (c), mengungkap kesetaraan antara massa dan energi."
+    },
+    "7": {
+      "text": "Tentang apakah eksperimen pikiran kucing Schrödinger?",
+      "choices": {
+        "A": "Perilaku kucing dalam gravitasi nol",
+        "B": "Paradoks superposisi kuantum pada skala makroskopis",
+        "C": "Bagaimana kucing dapat mengamati efek kuantum",
+        "D": "Interaksi cahaya dengan materi"
+      },
+      "explanation": "Kucing Schrödinger mengilustrasikan paradoks superposisi kuantum—seekor kucing di dalam kotak berada dalam kondisi hidup dan mati secara bersamaan sampai diamati, menyoroti masalah pengukuran dalam mekanika kuantum."
+    },
+    "8": {
+      "text": "Berapakah kecepatan cahaya di dalam ruang hampa?",
+      "choices": {
+        "A": "3 × 10⁶ m/s",
+        "B": "3 × 10⁸ m/s",
+        "C": "3 × 10¹⁰ m/s",
+        "D": "3 × 10¹² m/s"
+      },
+      "explanation": "Kecepatan cahaya di dalam ruang hampa adalah sekitar 3 × 10⁸ m/s (299.792.458 m/s). Kecepatan ini dilambangkan dengan 'c' dan merupakan batas kecepatan universal."
+    },
+    "9": {
+      "text": "Apakah keterikatan kuantum (quantum entanglement) itu?",
+      "choices": {
+        "A": "Dua partikel yang berputar satu sama lain",
+        "B": "Fenomena di mana partikel-partikel kuantum saling berkorelasi sehingga kondisi salah satunya langsung memengaruhi yang lain, tanpa memedulikan jarak",
+        "C": "Runtuhnya fungsi gelombang",
+        "D": "Transfer energi antarfoton"
+      },
+      "explanation": "Keterikatan kuantum menjelaskan partikel yang berkorelasi di mana pengukuran pada salah satu partikel langsung menentukan kondisi partikel lainnya, tidak peduli seberapa jauh jaraknya — Einstein menyebutnya sebagai 'aksi seram di kejauhan'."
+    },
+    "10": {
+      "text": "Apakah yang dinyatakan oleh hukum kekekalan energi?",
+      "choices": {
+        "A": "Energi dapat diciptakan tetapi tidak dapat dimusnahkan",
+        "B": "Energi dapat dimusnahkan tetapi tidak dapat diciptakan",
+        "C": "Total energi dari suatu sistem terisolasi adalah konstan",
+        "D": "Energi meningkat dalam semua reaksi"
+      },
+      "explanation": "Hukum kekekalan energi menyatakan bahwa total energi dalam sistem terisolasi adalah konstan — energi tidak dapat diciptakan maupun dimusnahkan, hanya dapat diubah dari satu bentuk ke bentuk lainnya."
+    },
+    "11": {
+      "text": "Konstanta Planck kira-kira sama dengan nilai berapa?",
+      "choices": {
+        "A": "6,626 × 10⁻³⁴ J·s",
+        "B": "6,626 × 10⁻²⁴ J·s",
+        "C": "9,109 × 10⁻³¹ kg",
+        "D": "1,602 × 10⁻¹⁹ C"
+      },
+      "explanation": "Konstanta Planck h ≈ 6,626 × 10⁻³⁴ J·s adalah konstanta fundamental yang menghubungkan energi foton dengan frekuensinya: E = hf."
+    },
+    "12": {
+      "text": "Gaya jenis apa yang menjaga planet-planet tetap mengorbit mengelilingi Matahari?",
+      "choices": {
+        "A": "Gaya elektromagnetik",
+        "B": "Gaya nuklir kuat",
+        "C": "Gaya gravitasi",
+        "D": "Gaya nuklir lemah"
+      },
+      "explanation": "Gravitasi adalah gaya yang menjaga planet-planet tetap berada di orbitnya mengelilingi Matahari. Tarikan gravitasi antara Matahari dan planet menyediakan gaya sentripetal untuk gerakan orbit."
+    },
+    "13": {
+      "text": "Apakah foton itu?",
+      "choices": {
+        "A": "Partikel bermuatan negatif",
+        "B": "Kuanta radiasi elektromagnetik tanpa massa dan tanpa muatan",
+        "C": "Sejenis neutron",
+        "D": "Satuan fluks magnetik"
+      },
+      "explanation": "Foton adalah kuantum cahaya dan radiasi elektromagnetik. Foton tidak memiliki massa diam dan tidak memiliki muatan listrik, merambat pada kecepatan c dan membawa energi E = hf."
+    },
+    "14": {
+      "text": "Apakah perbedaan antara energi kinetik dan energi potensial?",
+      "choices": {
+        "A": "Keduanya adalah hal yang sama",
+        "B": "Energi kinetik adalah energi gerak; energi potensial adalah energi yang disimpan karena posisi atau kondisi",
+        "C": "Energi kinetik adalah yang disimpan; energi potensial adalah energi gerak",
+        "D": "Keduanya membutuhkan gerakan untuk dapat ada"
+      },
+      "explanation": "Energi kinetik (EK = ½mv²) adalah energi yang dimiliki benda karena geraknya. Energi potensial (misalnya, EP = mgh) adalah energi yang disimpan berdasarkan posisi benda dalam suatu medan gaya."
+    },
+    "15": {
+      "text": "Apakah yang dinyatakan oleh Prinsip Pengecualian Pauli?",
+      "choices": {
+        "A": "Dua foton tidak dapat menempati ruang yang sama",
+        "B": "Tidak ada dua elektron dalam atom yang sama yang dapat memiliki bilangan kuantum yang identik",
+        "C": "Fermion dan boson mengikuti statistik yang sama",
+        "D": "Elektron bergerak dalam orbit lingkaran"
+      },
+      "explanation": "Prinsip Pengecualian Pauli menyatakan bahwa tidak ada dua fermion (seperti elektron) dalam sistem kuantum yang sama yang dapat menempati keadaan kuantum yang sama secara bersamaan. Ini menjelaskan struktur atom dan tabel periodik."
+    },
+    "16": {
+      "text": "Apakah fenomena pembiasan (refraksi) itu?",
+      "choices": {
+        "A": "Pemantulan cahaya dari suatu permukaan",
+        "B": "Pembelokan cahaya saat merambat dari satu medium ke medium lainnya",
+        "C": "Penyebaran cahaya melalui celah",
+        "D": "Penyerapan cahaya oleh materi"
+      },
+      "explanation": "Pembiasan terjadi saat cahaya mengalami perubahan kecepatan saat merambat dari satu medium ke medium lain (misalnya, udara ke kaca), sehingga menyebabkan arahnya membelok. Hal ini dijelaskan oleh Hukum Snellius: n₁ sin θ₁ = n₂ sin θ₂."
+    },
+    "17": {
+      "text": "Apakah materi gelap (dark matter) itu?",
+      "choices": {
+        "A": "Materi yang menyerap semua cahaya",
+        "B": "Materi hipotetis yang tidak berinteraksi dengan gaya elektromagnetik tetapi memengaruhi gravitasi",
+        "C": "Salah satu bentuk antimateri",
+        "D": "Lubang hitam secara kolektif"
+      },
+      "explanation": "Materi gelap adalah bentuk materi hipotetis yang tidak berinteraksi dengan gaya elektromagnetik (sehingga tidak dapat kita lihat) tetapi memberikan efek gravitasi yang dapat diamati pada kurva rotasi galaksi."
+    },
+    "18": {
+      "text": "Apakah teori Dentuman Besar (Big Bang) itu?",
+      "choices": {
+        "A": "Teori yang menjelaskan tentang ledakan besar di Bumi",
+        "B": "Model kosmologis yang menjelaskan alam semesta berkembang dari kondisi yang sangat panas dan padat sekitar 13,8 miliar tahun yang lalu",
+        "C": "Teori tentang tabrakan galaksi",
+        "D": "Model pembentukan inti atom"
+      },
+      "explanation": "Teori Big Bang menyatakan bahwa alam semesta bermula dari singularitas yang sangat panas dan padat sekitar 13,8 miliar tahun yang lalu, dan terus mengembang sejak saat itu, didukung oleh pengamatan radiasi latar belakang gelombang mikro kosmis dan pergeseran merah."
+    },
+    "19": {
+      "text": "Apakah Hukum Ohm itu?",
+      "choices": {
+        "A": "P = IV",
+        "B": "V = IR",
+        "C": "F = qE",
+        "D": "I = V/P"
+      },
+      "explanation": "Hukum Ohm menyatakan V = IR, di mana V adalah tegangan, I adalah kuat arus, dan R adalah hambatan. Ini menjelaskan hubungan linier antara tegangan dan arus listrik pada banyak konduktor."
+    },
+    "20": {
+      "text": "Apa yang menyebabkan timbulnya efek fotolistrik?",
+      "choices": {
+        "A": "Cahaya menyebabkan pemancaran elektron dari permukaan logam ketika frekuensinya melebihi nilai ambang batas",
+        "B": "Elektron memancarkan cahaya saat dipanaskan",
+        "C": "Proton menyerap foton",
+        "D": "Medan magnet memindahkan elektron"
+      },
+      "explanation": "Efek fotolistrik (dijelaskan oleh Einstein pada tahun 1905) adalah pemancaran elektron dari logam ketika terkena foton dengan frekuensi yang cukup. Ini membuktikan bahwa cahaya datang dalam bentuk kuanta diskret (foton), yang mengantarkan Einstein meraih Hadiah Nobel."
+    }
+  }
+}

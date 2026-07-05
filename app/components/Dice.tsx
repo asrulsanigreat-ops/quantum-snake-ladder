@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { useGameStore } from '../store/gameStore';
+import { useTranslation } from '../i18n/useTranslation';
 
 const PLAYER_ACCENT = [
   'text-yellow-400 drop-shadow-[0_0_8px_rgba(250,204,21,0.4)]',
@@ -27,6 +28,7 @@ export default function Dice() {
   const rollDice = useGameStore(s => s.rollDice);
   const players = useGameStore(s => s.players);
   const currentPlayerIndex = useGameStore(s => s.currentPlayerIndex);
+  const { t } = useTranslation();
 
   const isRolling = phase === 'rolling';
   const canRoll = phase === 'idle';
@@ -56,7 +58,7 @@ export default function Dice() {
     <div className="flex flex-col items-center gap-10">
       {/* Turn Indicator */}
       <div className="flex flex-col items-center gap-1 mt-4">
-         <span className="text-[9px] uppercase tracking-[0.4em] text-white/30 font-black">Current Turn</span>
+         <span className="text-[9px] uppercase tracking-[0.4em] text-white/30 font-black">{t('dice.currentTurn')}</span>
          <span className={`text-sm font-black uppercase tracking-widest ${PLAYER_ACCENT[currentPlayerIndex]}`}>
            {currentPlayer.name}
          </span>
@@ -88,7 +90,7 @@ export default function Dice() {
               {/* Pips */}
               <div className={`grid gap-1 p-3 w-full h-full ${getPipGridClass(face)}`}>
                 {Array.from({ length: face }).map((_, i) => (
-                  <div key={i} className="w-full aspect-square bg-white rounded-full shadow-[0_0_5px_rgba(255,255,255,0.8)] m-auto" 
+                  <div key={i} className="w-full aspect-square bg-white rounded-full shadow-[0_0_5px_rgba(255,255,255,0.8)] m-auto"
                     style={{ width: face === 1 ? '40%' : '70%' }}
                   />
                 ))}
@@ -113,7 +115,7 @@ export default function Dice() {
           }
         `}
       >
-        {isRolling ? 'Rolling...' : 'Ignition'}
+        {isRolling ? t('dice.rolling') : t('dice.ignition')}
       </motion.button>
     </div>
   );
@@ -150,7 +152,7 @@ function getFaceTransform(face: number): string {
 function getPipGridClass(face: number): string {
   switch (face) {
     case 1: return 'grid-cols-1 grid-rows-1';
-    case 2: return 'grid-cols-2 grid-rows-2'; // staggered manually usually, but simple grid for now
+    case 2: return 'grid-cols-2 grid-rows-2';
     case 3: return 'grid-cols-3 grid-rows-3';
     case 4: return 'grid-cols-2 grid-rows-2';
     case 5: return 'grid-cols-3 grid-rows-3';

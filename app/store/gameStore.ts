@@ -153,7 +153,7 @@ export const useGameStore = create<GameState & GameActions>()(
         const isWormhole = pendingEvent.type === 'ladder';
         const isTrap = pendingEvent.type === 'snake';
         const effectName = isWormhole ? 'ladder' : 'snake';
-        const floatMsg = isWormhole ? 'Wormhole Activated!' : 'Energy Trap!';
+        const floatMsg = isWormhole ? 'floating.wormhole' : 'floating.trap';
         
         set({ 
            soundTrigger: { effect: effectName, id: Date.now() },

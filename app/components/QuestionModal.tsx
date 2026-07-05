@@ -4,9 +4,11 @@ import React from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useGameStore } from '../store/gameStore';
 import { QUESTIONS } from '../data/questions';
+import { useTranslation } from '../i18n/useTranslation';
 
 export default function QuestionModal() {
   const { phase, pendingEvent, answerQuestion, answerResult, dismissResult, players, currentPlayerIndex } = useGameStore();
+  const { t } = useTranslation();
 
   if (phase !== 'question' && phase !== 'result') return null;
   if (!pendingEvent) return null;
@@ -30,10 +32,10 @@ export default function QuestionModal() {
           {/* Header */}
           <div className={`p-6 text-center border-b border-white/5 ${pendingEvent.type === 'ladder' ? 'bg-cyan-500/10' : 'bg-pink-500/10'}`}>
             <h2 className="text-[10px] uppercase tracking-[0.4em] font-black opacity-40 mb-1 text-white">
-              {pendingEvent.type === 'ladder' ? 'Wormhole Verification' : 'Energy Field Analysis'}
+              {pendingEvent.type === 'ladder' ? t('question.wormholeVerification') : t('question.energyFieldAnalysis')}
             </h2>
             <p className={`text-sm font-black uppercase tracking-widest ${pendingEvent.type === 'ladder' ? 'text-cyan-400' : 'text-pink-400'}`}>
-              Player: {players[currentPlayerIndex].name}
+              {t('question.player')} {players[currentPlayerIndex].name}
             </p>
           </div>
 
@@ -41,7 +43,7 @@ export default function QuestionModal() {
             {phase === 'question' ? (
               <>
                 <p className="text-lg font-bold text-white mb-8 leading-relaxed">
-                  {question.text}
+                  {t(`questions.${question.id}.text`)}
                 </p>
 
                 <div className="grid grid-cols-1 gap-3">
@@ -55,7 +57,7 @@ export default function QuestionModal() {
                         {choice}
                       </div>
                       <span className="flex-1 text-sm font-semibold text-white/80 group-hover:text-white">
-                        {question.choices[choice]}
+                        {t(`questions.${question.id}.choices.${choice}`)}
                       </span>
                     </button>
                   ))}
@@ -67,23 +69,23 @@ export default function QuestionModal() {
                   {answerResult === 'correct' ? '✓' : '✗'}
                 </div>
                 <h3 className={`text-2xl font-black uppercase tracking-widest mb-2 ${answerResult === 'correct' ? 'text-cyan-400' : 'text-pink-400'}`}>
-                  {answerResult === 'correct' ? 'Access Granted' : 'Shields Failed'}
+                  {answerResult === 'correct' ? t('question.accessGranted') : t('question.shieldsFailed')}
                 </h3>
                 <p className="text-sm font-bold text-white/40 mb-6 uppercase tracking-widest">
-                  {answerResult === 'correct' 
-                    ? (pendingEvent.type === 'ladder' ? 'Accelerating through Wormhole' : 'Distortion Synchronized')
-                    : (pendingEvent.type === 'ladder' ? 'Wormhole Collapsed' : 'Falling through Spacetime')}
+                  {answerResult === 'correct'
+                    ? (pendingEvent.type === 'ladder' ? t('question.accelerating') : t('question.distortionSync'))
+                    : (pendingEvent.type === 'ladder' ? t('question.wormholeCollapsed') : t('question.fallingSpacetime'))}
                 </p>
                 <div className="p-6 rounded-2xl bg-white/5 border border-white/5 text-left mb-8">
                    <p className="text-sm leading-relaxed text-white/60">
-                     <span className="text-white font-bold">Explanation:</span> {question.explanation}
+                     <span className="text-white font-bold">{t('question.explanation')}</span>{' '}{t(`questions.${question.id}.explanation`)}
                    </p>
                 </div>
                 <button
                   onClick={dismissResult}
                   className="w-full py-4 rounded-xl bg-white text-black font-black uppercase tracking-[0.3em] text-[10px] hover:scale-105 transition-transform cursor-pointer"
                 >
-                  Continue
+                  {t('question.continue')}
                 </button>
               </div>
             )}
